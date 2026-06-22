@@ -1,0 +1,12 @@
+Easy EXE Build Steps:
+
+1. Extract this ZIP.
+2. Upload ALL extracted files/folders to GitHub repository root.
+3. GitHub > Actions > Build Windows EXE > Run workflow.
+4. Wait 5-15 minutes.
+5. Open the completed workflow > Artifacts > download AMR-TV-Windows-EXE.
+
+AppVeyor alternative:
+1. Connect this GitHub repo in AppVeyor.
+2. New Build.
+3. Artifacts > download AMR-TV-Windows-EXE.

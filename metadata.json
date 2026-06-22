@@ -1,0 +1,6 @@
+{
+  "name": "AMR TV",
+  "description": "A premium Windows Live TV desktop client styled application built with React, Vite, and tailwind. Features M3U8 HLS streaming, full channel listings, recent channels, favorites, and secure custom REST API binding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
